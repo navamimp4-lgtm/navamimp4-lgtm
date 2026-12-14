@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Navami 👋
 
-<!--
-**navamimp4-lgtm/navamimp4-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**B.Tech Data Analytics Student**
 
-Here are some ideas to get you started:
+I am learning Python, SQL, data analysis, and machine learning, and I enjoy using data to understand problems and build practical solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills I'm Building
+
+- Python
+- SQL
+- Data Analysis
+- Machine Learning
+
+## What I'm Interested In
+
+- Solving real-world problems using data
+- Data visualization and analytics
+- Building projects that turn data into useful insights
